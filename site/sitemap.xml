@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://meetcriticalpoint.com/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://meetcriticalpoint.com/about</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://meetcriticalpoint.com/cases</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://meetcriticalpoint.com/contact</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://meetcriticalpoint.com/custom</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://meetcriticalpoint.com/faq</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://meetcriticalpoint.com/join</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://meetcriticalpoint.com/parent-class</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://meetcriticalpoint.com/team</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://meetcriticalpoint.com/teen</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://meetcriticalpoint.com/terms</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://meetcriticalpoint.com/services</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://meetcriticalpoint.com/services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meetcriticalpoint.com/en/services"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://meetcriticalpoint.com/zh-hant/services"/>
+  </url>
+  <url>
+    <loc>https://meetcriticalpoint.com/en/services</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://meetcriticalpoint.com/services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meetcriticalpoint.com/en/services"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://meetcriticalpoint.com/zh-hant/services"/>
+  </url>
+  <url>
+    <loc>https://meetcriticalpoint.com/zh-hant/services</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://meetcriticalpoint.com/services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meetcriticalpoint.com/en/services"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://meetcriticalpoint.com/zh-hant/services"/>
+  </url>
+</urlset>

@@ -2,14 +2,27 @@
 
 Company website for Critical Point Internet Technology Service Limited.
 
-Live site: https://critical-point-ai.netlify.app
+Live site: https://meetcriticalpoint.com (Netlify) and https://www.meetcriticalpoint.com (Tencent EdgeOne)
 
-## Stack
+## Two parts, one build
 
-- React and vinext
-- Static export hosted on Netlify
+| Part | Addresses | Where it comes from |
+| --- | --- | --- |
+| Company site | `/`, `/custom`, `/parent-class`, `/cases`, `/team`, `/teen`, `/about`, `/join`, `/faq`, `/contact`, `/terms` | `site/`, finished static pages in Simplified Chinese and English (`?lang=en`) |
+| Consulting and training | `/services`, `/en/services`, `/zh-hant/services` | `app/`, React and vinext, with the enquiry form |
+
+`pnpm run build` builds the app into `dist/client`, then `scripts/copy-prerendered.mjs` copies `site/` over it. The company site therefore replaces the app's own home pages, 404 page, `robots.txt` and `sitemap.xml`. The former home addresses `/zh` and `/zh-hant` lead to the new home page.
+
+Both hosts build from `main`.
+
+- **Updating the company site:** `site/` is generated from a separate source project. Replace the whole folder with a new copy; do not edit the files in it by hand.
+- **Going back to the previous home page:** revert the commit that added `site/`. The former home page is still in `app/HomePage.tsx`.
+
+## Stack of the consulting pages
+
+- React and vinext, exported as static pages
 - Project brief submissions stored in Supabase
-- English default with Simplified and Traditional Chinese
+- Simplified Chinese, Traditional Chinese and English
 
 ## Local development
 
@@ -28,7 +41,7 @@ Apply `supabase/schema.sql` once in the Supabase SQL editor before enabling the 
 
 ## More services and unified contact
 
-The company homepage retains its business content and links to `/services` (Simplified Chinese), `/en/services` (English), or `/zh-hant/services` (Traditional Chinese). Existing homepage `#contact` links redirect to the matching service page. Enterprise AI work is described in the introduction and quoted by project; the page then presents paid consultation, AI/product training, upcoming free AI products, and contact/social accounts without repeating the founder biography.
+The pages are `/services` (Simplified Chinese), `/en/services` (English) and `/zh-hant/services` (Traditional Chinese). The company site does not link to them. Enterprise AI work is described in the introduction and quoted by project; the page then presents paid consultation, AI/product training, upcoming free AI products, and contact/social accounts without repeating the founder biography.
 
 The unified contact form is now on the service page. Service links preselect a topic using `?service=career#enquiry` (or another valid service ID). Enterprise enquiries retain the original four project stages; other topics store the chosen topic label in `stage`, which matches the existing `supabase/schema.sql` text constraint. Scope, prices and résumé-sharing conditions are unchanged. There is no automatic payment or booking.
 

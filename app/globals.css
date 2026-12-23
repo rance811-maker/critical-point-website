@@ -1,4 +1,6 @@
 @import "tailwindcss";
+/* site/ holds finished pages with their own CSS; keep it out of class detection. */
+@source not "../site";
 
 :root {
   --ink: #07131b;

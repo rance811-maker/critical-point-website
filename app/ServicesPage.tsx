@@ -6,7 +6,8 @@ import ProductExperiences, { type ProductGroup } from "./ProductExperiences";
 import GrammarQuestShowcase from "./GrammarQuestShowcase";
 import "./services.css";
 
-const homePaths: Record<Lang, string> = { "zh-Hans": "/zh", en: "/", "zh-Hant": "/zh-hant" };
+// The company home page (site/index.html) holds both languages and reads ?lang.
+const homePaths: Record<Lang, string> = { "zh-Hans": "/?lang=zh", en: "/?lang=en", "zh-Hant": "/?lang=zh" };
 const traditionalCopy = toTraditional(personalCopy.zh);
 const pageCopy = {
   zh: {

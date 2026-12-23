@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh" data-page="class" data-zone="parent" data-toc
+      data-title-zh="家长实操课｜AI × 家庭学习 · 临界创新" data-title-en="Parent Workshop | AI × learning at home · Critical Point"
+      data-desc-zh="家长实操课（AI × 家庭学习）：按次收费，单次 90 分钟，一节课只聚焦一个问题。90 分钟并非全程讲授，而是在顾问指导下完成搭建；一次课做出一个基础版小工具，可回家试用。" data-desc-en="The Parent Workshop (AI × learning at home): charged per session, 90 minutes each, one question per session. The 90 minutes are not a lecture; they are spent building with an advisor's guidance. One session produces a basic working version of a small tool to try at home.">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家长实操课｜AI × 家庭学习 · 临界创新</title>
+<meta name="description" content="家长实操课（AI × 家庭学习）：按次收费，单次 90 分钟，一节课只聚焦一个问题。90 分钟并非全程讲授，而是在顾问指导下完成搭建；一次课做出一个基础版小工具，可回家试用。">
+<link rel="canonical" href="https://meetcriticalpoint.com/parent-class">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="临界创新 Critical Point">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="家长实操课｜AI × 家庭学习 · 临界创新">
+<meta property="og:description" content="家长实操课（AI × 家庭学习）：按次收费，单次 90 分钟，一节课只聚焦一个问题。90 分钟并非全程讲授，而是在顾问指导下完成搭建；一次课做出一个基础版小工具，可回家试用。">
+<meta property="og:url" content="https://meetcriticalpoint.com/parent-class">
+<meta property="og:image" content="https://meetcriticalpoint.com/assets/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="临界创新 Critical Point">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FAF7F1">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" type="image/png" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/css/site.css?v=0998abb0">
+<link rel="stylesheet" href="/assets/css/pages.css?v=0998abb0">
+<link rel="stylesheet" href="/assets/css/demos.css?v=0998abb0">
+<script>
+(function () {
+  var lang = 'zh';
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'en' || q === 'zh') { lang = q; try { localStorage.setItem('cp-lang', lang); } catch (e) {} }
+    else { lang = localStorage.getItem('cp-lang') === 'en' ? 'en' : 'zh'; }
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute('data-lang', lang);
+  root.lang = lang === 'en' ? 'en' : 'zh-CN';
+  if (lang === 'en') { document.title = root.getAttribute('data-title-en'); }
+  root.className += ' js';
+})();
+</script>
+</head>
+<body class="page-class">
+<a class="skip-link" href="#main"><span class="zh" lang="zh-CN">跳到正文</span><span class="en" lang="en">Skip to content</span></a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-in">
+    <a class="brand" href="/" aria-label="临界创新 首页" data-i18n-aria-label="临界创新 首页||Critical Point home">
+      <img class="brand-mark" src="/assets/img/logo-mark.png" alt="" width="44" height="44">
+      <span class="brand-text">
+        <span class="brand-name">
+          <span class="brand-zh">临界创新</span>
+          <span class="brand-en">Critical Point</span>
+        </span>
+        <span class="brand-tag"><span class="zh" lang="zh-CN">专注家庭学习的<br> AI 教育科技公司</span><span class="en" lang="en">AI education <i>technology </i><br>for learning at home</span></span>
+      </span>
+    </a>
+
+    <nav class="aud aud-desk" aria-label="给家长，还是给孩子" data-i18n-aria-label="给家长，还是给孩子||For parents or for young people">
+<a class="aud-tab is-parent" href="/" data-zone-tab="parent" aria-current="true">
+  <small><span class="zh" lang="zh-CN">给家长</span><span class="en" lang="en">For parents</span></small>
+  <b><span class="zh" lang="zh-CN">AI 辅助学习定制与培训</span><span class="en" lang="en">Custom builds &amp; training</span></b>
+</a>
+<a class="aud-tab is-teen" href="/teen" data-zone-tab="teen">
+  <small><span class="zh" lang="zh-CN">给孩子 · 旗下子品牌</span><span class="en" lang="en"><span class="nowrap">Ages 9–15</span> · sub-brand</span></small>
+  <b><i class="teen-mark" aria-hidden="true"></i><span class="zh" lang="zh-CN">少年产品实战派</span><span class="en" lang="en">Young Product Builders</span></b>
+</a>
+
+    </nav>
+
+    <div class="header-actions">
+      <a class="header-link" href="/about" data-nav="about"><span class="zh" lang="zh-CN">关于我们</span><span class="en" lang="en">About</span></a>
+      <a class="header-link" href="/join" data-nav="join"><span class="zh" lang="zh-CN">讲师招募</span><span class="en" lang="en">Careers</span></a>
+      <div class="lang-switch" role="group" aria-label="语言" data-i18n-aria-label="语言||Language">
+        <button type="button" data-set-lang="zh" aria-pressed="true" aria-label="简体中文">中</button>
+        <button type="button" data-set-lang="en" aria-pressed="false" aria-label="English">EN</button>
+      </div>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="打开菜单" data-i18n-aria-label="打开菜单||Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="aud aud-row" aria-label="给家长，还是给孩子" data-i18n-aria-label="给家长，还是给孩子||For parents or for young people">
+<a class="aud-tab is-parent" href="/" data-zone-tab="parent" aria-current="true">
+  <small><span class="zh" lang="zh-CN">给家长</span><span class="en" lang="en">For parents</span></small>
+  <b><span class="zh" lang="zh-CN">AI 辅助学习定制与培训</span><span class="en" lang="en">Custom builds &amp; training</span></b>
+</a>
+<a class="aud-tab is-teen" href="/teen" data-zone-tab="teen">
+  <small><span class="zh" lang="zh-CN">给孩子 · 旗下子品牌</span><span class="en" lang="en"><span class="nowrap">Ages 9–15</span> · sub-brand</span></small>
+  <b><i class="teen-mark" aria-hidden="true"></i><span class="zh" lang="zh-CN">少年产品实战派</span><span class="en" lang="en">Young Product Builders</span></b>
+</a>
+
+</nav>
+
+<nav class="subnav subnav-parent" aria-label="家长服务" data-i18n-aria-label="家长服务||For parents">
+  <div class="wrap subnav-in">
+    <a class="subnav-label" href="/"><img src="/assets/img/favicon.png" alt="" width="28" height="28"><span class="zh" lang="zh-CN">家长服务</span><span class="en" lang="en">For parents</span></a>
+    <a href="/custom" data-nav="custom"><span class="zh" lang="zh-CN">一对一定制</span><span class="en" lang="en">Custom build</span></a>
+    <a href="/parent-class" data-nav="class" aria-current="page"><span class="zh" lang="zh-CN">家长实操课</span><span class="en" lang="en">Parent Workshop</span></a>
+    <a href="/cases" data-nav="cases"><span class="zh" lang="zh-CN">案例与作品</span><span class="en" lang="en">Cases &amp; work</span></a>
+    <a href="/team" data-nav="team"><span class="zh" lang="zh-CN">顾问团队</span><span class="en" lang="en">Advisors</span></a>
+    <a href="/faq" data-nav="faq"><span class="zh" lang="zh-CN">常见问题</span><span class="en" lang="en">FAQ</span></a>
+    <a class="btn btn-ink btn-sm subnav-cta" href="/contact"><span class="zh" lang="zh-CN">预约咨询</span><span class="en" lang="en">Enquire</span></a>
+  </div>
+</nav>
+<nav class="subnav subnav-teen on-gold" aria-label="少年产品实战派" data-i18n-aria-label="少年产品实战派||Young Product Builders" data-spy>
+  <div class="wrap subnav-in">
+    <a class="subnav-label" href="/teen"><i class="teen-mark" aria-hidden="true"></i><span class="zh" lang="zh-CN">少年产品实战派</span><span class="en" lang="en">Young Product Builders</span></a>
+    <a href="/teen#levels"><span class="zh" lang="zh-CN">三层进阶</span><span class="en" lang="en">Three levels</span></a>
+    <a href="/teen#sessions"><span class="zh" lang="zh-CN">四次课</span><span class="en" lang="en">Four sessions</span></a>
+    <a href="/teen#bookfair"><span class="zh" lang="zh-CN">课堂示例</span><span class="en" lang="en">Class example</span></a>
+    <a href="/teen#projects"><span class="zh" lang="zh-CN">项目示例</span><span class="en" lang="en">Projects</span></a>
+    <a href="/teen#formats"><span class="zh" lang="zh-CN">年龄与形式</span><span class="en" lang="en">Ages &amp; formats</span></a>
+    <a href="/teen#try"><span class="zh" lang="zh-CN">在家体验</span><span class="en" lang="en">Try at home</span></a>
+    <a class="btn btn-ink btn-sm subnav-cta" href="/contact?service=teen"><span class="zh" lang="zh-CN">咨询少年课程</span><span class="en" lang="en">Enquire</span></a>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu" hidden>
+  <div class="wrap mm">
+    <nav class="mm-group" aria-label="家长服务" data-i18n-aria-label="家长服务||For parents">
+      <p class="mm-cap"><b><span class="zh" lang="zh-CN">给家长</span><span class="en" lang="en">For parents</span></b><span class="zh" lang="zh-CN">AI 辅助学习定制与培训</span><span class="en" lang="en">Custom builds &amp; training</span></p>
+      <div class="mm-grid">
+        <a href="/" data-nav="home"><span class="zh" lang="zh-CN">首页</span><span class="en" lang="en">Home</span></a>
+        <a href="/custom" data-nav="custom"><span class="zh" lang="zh-CN">一对一定制</span><span class="en" lang="en">Custom build</span></a>
+        <a href="/parent-class" data-nav="class" aria-current="page"><span class="zh" lang="zh-CN">家长实操课</span><span class="en" lang="en">Parent Workshop</span></a>
+        <a href="/cases" data-nav="cases"><span class="zh" lang="zh-CN">案例与作品</span><span class="en" lang="en">Cases &amp; work</span></a>
+        <a href="/team" data-nav="team"><span class="zh" lang="zh-CN">顾问团队</span><span class="en" lang="en">Advisors</span></a>
+        <a href="/faq" data-nav="faq"><span class="zh" lang="zh-CN">常见问题</span><span class="en" lang="en">FAQ</span></a>
+      </div>
+    </nav>
+    <nav class="mm-group is-teen on-gold" aria-label="少年产品实战派" data-i18n-aria-label="少年产品实战派||Young Product Builders">
+      <p class="mm-cap"><b><span class="zh" lang="zh-CN">给孩子</span><span class="en" lang="en">For ages 9–15</span></b><span class="zh" lang="zh-CN">临界创新旗下子品牌</span><span class="en" lang="en">A Critical Point sub-brand</span></p>
+      <a class="mm-teen" href="/teen" data-nav="teen"><i class="teen-mark" aria-hidden="true"></i><span class="zh" lang="zh-CN">少年产品实战派</span><span class="en" lang="en">Young Product Builders</span><span aria-hidden="true">→</span></a>
+      <div class="mm-sub">
+        <a href="/teen#levels"><span class="zh" lang="zh-CN">三层进阶</span><span class="en" lang="en">Three levels</span></a>
+        <a href="/teen#bookfair"><span class="zh" lang="zh-CN">课堂示例</span><span class="en" lang="en">Class example</span></a>
+        <a href="/teen#projects"><span class="zh" lang="zh-CN">项目示例</span><span class="en" lang="en">Projects</span></a>
+        <a href="/teen#formats"><span class="zh" lang="zh-CN">年龄与形式</span><span class="en" lang="en">Ages &amp; formats</span></a>
+      </div>
+    </nav>
+    <nav class="mm-co" aria-label="公司" data-i18n-aria-label="公司||Company">
+      <a href="/about" data-nav="about"><span class="zh" lang="zh-CN">关于我们</span><span class="en" lang="en">About us</span></a>
+      <a href="/join" data-nav="join"><span class="zh" lang="zh-CN">讲师与顾问招募</span><span class="en" lang="en">Careers</span></a>
+      <a href="/terms" data-nav="terms"><span class="zh" lang="zh-CN">服务说明与隐私</span><span class="en" lang="en">Terms &amp; privacy</span></a>
+    </nav>
+    <a class="btn btn-ink btn-lg mobile-cta" href="/contact"><span class="zh" lang="zh-CN">预约咨询</span><span class="en" lang="en">Book a consultation</span><span class="arr" aria-hidden="true">→</span></a>
+  </div>
+</div>
+
+<main id="main">
+
+<section class="page-hero">
+  <div class="wrap page-hero-grid">
+    <div>
+      <h1><span class="zh" lang="zh-CN">家长实操课</span><span class="en" lang="en">Parent Workshop</span></h1>
+      <p class="lead"><span class="zh" lang="zh-CN">AI × 家庭学习。带来自家孩子的一个具体困难，在顾问指导下亲手搭建：梳理过程、判断原因、选工具、试做和修订。一次课做出一个基础版小工具，可回家试用。</span><span class="en" lang="en">AI × learning at home. Bring one specific difficulty your own child has and build the answer yourself with an advisor's guidance: map the process, judge the cause, choose a tool, build and revise. One session produces a basic working version of a small tool you can try at home.</span></p>
+      <div class="fact-row">
+        <span class="fact"><span class="zh" lang="zh-CN">单次 90 分钟</span><span class="en" lang="en">90 minutes per session</span></span>
+        <span class="fact"><span class="zh" lang="zh-CN">按次收费</span><span class="en" lang="en">Charged per session</span></span>
+        <span class="fact"><span class="zh" lang="zh-CN">一节课只聚焦一个问题</span><span class="en" lang="en">One question per session</span></span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-ink btn-lg" href="/contact?service=class"><span class="zh" lang="zh-CN">预约咨询</span><span class="en" lang="en">Book a consultation</span><span class="arr" aria-hidden="true">→</span></a>
+        <a class="link" href="#compare"><span class="zh" lang="zh-CN">与一对一定制的区别</span><span class="en" lang="en">How it differs from the custom build</span></a>
+      </div>
+    </div>
+    <figure class="page-hero-fig">
+      <img class="illus" src="/assets/img/parent.webp" width="623" height="623" decoding="async"
+           alt="一位家长在桌前对着笔记本电脑，在本子上画流程草图" data-i18n-alt="一位家长在桌前对着笔记本电脑，在本子上画流程草图||A parent at a desk with a laptop, sketching a flow in a notebook">
+      <figcaption class="illus-cap"><span class="zh" lang="zh-CN">情境插画</span><span class="en" lang="en">Illustrative artwork</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<nav class="toc" aria-label="本页目录" data-i18n-aria-label="本页目录||On this page" data-spy><div class="toc-in">
+  <a href="#outline"><span class="zh" lang="zh-CN">课堂大纲</span><span class="en" lang="en">Outline</span></a>
+  <a href="#results"><span class="zh" lang="zh-CN">课程成果</span><span class="en" lang="en">Take-away</span></a>
+  <a href="#make"><span class="zh" lang="zh-CN">动画制作</span><span class="en" lang="en">Animation</span></a>
+  <a href="#compare"><span class="zh" lang="zh-CN">与定制的区别</span><span class="en" lang="en">vs custom</span></a>
+  <a href="#prepare"><span class="zh" lang="zh-CN">课前准备</span><span class="en" lang="en">Prepare</span></a>
+</div></nav>
+
+<section class="section bg-paper2" id="outline">
+  <div class="wrap split">
+    <div class="split-head">
+      <h2><span class="zh" lang="zh-CN">课堂大纲</span><span class="en" lang="en">Session outline</span></h2>
+      <p class="lead"><span class="zh" lang="zh-CN">一节课只解决一个问题，问题来自你自己的孩子，不是通用的例题。</span><span class="en" lang="en">One session works on one question, and the question comes from your own child, not from a generic example.</span></p>
+      <p class="head-note"><span class="zh" lang="zh-CN">90 分钟并非全程讲授，而是在顾问指导下完成搭建的过程：以下六个环节在一次课内完成，课程结束时做出一个基础版。</span><span class="en" lang="en">The 90 minutes are not a lecture. They are the time it takes to build, with an advisor guiding you: the six steps listed here are completed within one session, and you finish with a basic working version.</span></p>
+    </div>
+    <ol class="outline">
+      <li>
+        <h3><span class="zh" lang="zh-CN">选一个具体困难</span><span class="en" lang="en">Choose one specific difficulty</span></h3>
+        <p><span class="zh" lang="zh-CN">越具体越好。例如：孩子说得出“动能”，解释牛奶变暖时却说热能是“产生”的。</span><span class="en" lang="en">The more specific the better. For example: the child can say “kinetic energy”, yet explains warming milk by saying the heat was “produced”.</span></p>
+      </li>
+      <li>
+        <h3><span class="zh" lang="zh-CN">梳理过程</span><span class="en" lang="en">Map the process</span></h3>
+        <p><span class="zh" lang="zh-CN">孩子从读题到作答，每一步留下了什么。</span><span class="en" lang="en">From reading the question to answering it, what did each step leave behind?</span></p>
+      </li>
+      <li>
+        <h3><span class="zh" lang="zh-CN">判断原因</span><span class="en" lang="en">Judge the cause</span></h3>
+        <p><span class="zh" lang="zh-CN">缺口在哪一步，依据是什么。</span><span class="en" lang="en">Where the gap is, and what the evidence is.</span></p>
+      </li>
+      <li>
+        <h3><span class="zh" lang="zh-CN">选工具</span><span class="en" lang="en">Choose the tool</span></h3>
+        <p><span class="zh" lang="zh-CN">需要长期记录的，用追踪表；需要看清一个变化过程的，用动画。</span><span class="en" lang="en">For keeping track over time, a tracker. For seeing a process of change clearly, an animation.</span></p>
+      </li>
+      <li>
+        <h3><span class="zh" lang="zh-CN">试做</span><span class="en" lang="en">Build</span></h3>
+        <p><span class="zh" lang="zh-CN">当堂做出第一版。</span><span class="en" lang="en">Make a first version in the session.</span></p>
+      </li>
+      <li>
+        <h3><span class="zh" lang="zh-CN">修订</span><span class="en" lang="en">Revise</span></h3>
+        <p><span class="zh" lang="zh-CN">对照最初的困难改一轮，带回家试用。</span><span class="en" lang="en">Revise once against the original difficulty, then take it home to try.</span></p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="results">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span class="zh" lang="zh-CN">课程成果</span><span class="en" lang="en">What you take away</span></h2>
+      <p class="lead"><span class="zh" lang="zh-CN">一次课做出一个基础版小工具，可回家试用：如一张知识点追踪表，或一段讲清原理的动画。</span><span class="en" lang="en">One session produces a basic working version of a small tool to try at home: a knowledge-point tracker, for instance, or a short animation that makes a principle clear.</span></p>
+    </div>
+    <div class="take-grid" data-swipe>
+      <article class="take-card">
+        <header>
+          <h3><span class="zh" lang="zh-CN">知识点追踪表</span><span class="en" lang="en">A knowledge-point tracker</span></h3>
+          <span class="demo-flag"><span class="zh" lang="zh-CN">示例</span><span class="en" lang="en">Sample</span></span>
+        </header>
+        <div class="mx-wrap">
+          <table class="mx-table tracker">
+            <thead>
+              <tr>
+                <th scope="col"><span class="zh" lang="zh-CN">知识点</span><span class="en" lang="en">Knowledge point</span></th>
+                <th scope="col"><span class="zh" lang="zh-CN">这次怎么完成的</span><span class="en" lang="en">How it was done this time</span></th>
+                <th scope="col"><span class="zh" lang="zh-CN">下一次检查什么</span><span class="en" lang="en">What to check next time</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><span class="zh" lang="zh-CN">因数 · 列全</span><span class="en" lang="en">Factors · listing them all</span></th>
+                <td data-label="这次怎么完成的" data-i18n-data-label="这次怎么完成的||How it was done this time"><span class="mx bad"><span class="zh" lang="zh-CN">独立完成 · 漏 12、多写 22</span><span class="en" lang="en">Alone · 12 missing, 22 added</span></span></td>
+                <td data-label="下一次检查什么" data-i18n-data-label="下一次检查什么||What to check next time"><span class="zh" lang="zh-CN">能否成对列全</span><span class="en" lang="en">Can they be listed completely, in pairs?</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="zh" lang="zh-CN">因数 · 用来解题</span><span class="en" lang="en">Factors · used to solve</span></th>
+                <td data-label="这次怎么完成的" data-i18n-data-label="这次怎么完成的||How it was done this time"><span class="mx ok"><span class="zh" lang="zh-CN">独立完成</span><span class="en" lang="en">Alone</span></span></td>
+                <td data-label="下一次检查什么" data-i18n-data-label="下一次检查什么||What to check next time"><span class="zh" lang="zh-CN">降低练习频率</span><span class="en" lang="en">Practise less often</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="zh" lang="zh-CN">平行四边形面积</span><span class="en" lang="en">Area of a parallelogram</span></th>
+                <td data-label="这次怎么完成的" data-i18n-data-label="这次怎么完成的||How it was done this time"><span class="mx due"><span class="zh" lang="zh-CN">提示后完成</span><span class="en" lang="en">After a hint</span></span></td>
+                <td data-label="下一次检查什么" data-i18n-data-label="下一次检查什么||What to check next time"><span class="zh" lang="zh-CN">去掉提示，再做一道</span><span class="en" lang="en">One more, without the hint</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p><span class="zh" lang="zh-CN">一张表只回答一件事：下一次该检查什么。</span><span class="en" lang="en">The table answers one thing only: what to check next time.</span></p>
+        <a class="link" href="/cases#math"><span class="zh" lang="zh-CN">查看数学案例</span><span class="en" lang="en">See the maths case</span></a>
+      </article>
+
+      <article class="take-card is-anim">
+        <header>
+          <h3><span class="zh" lang="zh-CN">一段讲清原理的动画</span><span class="en" lang="en">An animation that makes a principle clear</span></h3>
+        </header>
+        <figure>
+          <img class="illus" src="/assets/img/science.webp" width="1536" height="1024" loading="lazy" decoding="async"
+               alt="一位家长和一个孩子坐在桌前，桌上左边是热饮、右边是冷牛奶，平板上显示两支温度计" data-i18n-alt="一位家长和一个孩子坐在桌前，桌上左边是热饮、右边是冷牛奶，平板上显示两支温度计||A parent and a child at a table with a hot drink on the left and cold milk on the right; a tablet shows two thermometers">
+          <figcaption class="illus-cap"><span class="zh" lang="zh-CN">情境插画</span><span class="en" lang="en">Illustrative artwork</span></figcaption>
+        </figure>
+        <p><span class="zh" lang="zh-CN">动画不是把答案演示一遍：先让孩子预测，再播放，最后换一个情境让孩子自己解释。下方两段动画即按此方法制作。</span><span class="en" lang="en">The animation is not a replay of the answer: the child predicts first, then watches, then explains a new situation unaided. The two animations below were made this way.</span></p>
+        <a class="link" href="#make"><span class="zh" lang="zh-CN">查看两段动画及制作步骤</span><span class="en" lang="en">See both animations and how they were made</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-paper2" id="make">
+  <div class="wrap">
+    <div class="split make-head">
+      <div class="split-head">
+        <h2><span class="zh" lang="zh-CN">动画制作步骤</span><span class="en" lang="en">How an animation is made</span></h2>
+        <p class="lead"><span class="zh" lang="zh-CN">家长也能学会制作。一段动画分五个步骤完成。</span><span class="en" lang="en">Parents can learn to make these. One animation takes five steps.</span></p>
+      </div>
+      <ol class="five">
+        <li><span class="zh" lang="zh-CN"><b>先选难点。</b>孩子卡在哪一个具体的理解上。</span><span class="en" lang="en"><b>Choose the difficulty.</b> The one specific point of understanding where the child is stuck.</span></li>
+        <li><span class="zh" lang="zh-CN"><b>确定起止画面，和需要保持不变的量。</b></span><span class="en" lang="en"><b>Fix the first frame, the last frame, and the quantity that must stay constant.</b></span></li>
+        <li><span class="zh" lang="zh-CN"><b>借 AI 做出过程。</b>把起止和规则讲清楚，中间的变化交给它生成。</span><span class="en" lang="en"><b>Use AI to build the process.</b> State the two frames and the rule clearly, and let it generate the change in between.</span></li>
+        <li><span class="zh" lang="zh-CN"><b>核对方向、比例和数量。</b>生成的过程对不对，要自己检查。</span><span class="en" lang="en"><b>Check direction, proportion and quantity.</b> Whether the generated process is right is something you check yourself.</span></li>
+        <li><span class="zh" lang="zh-CN"><b>在关键位置停下，请孩子预测。</b></span><span class="en" lang="en"><b>Pause at the key moment and ask the child to predict.</b></span></li>
+      </ol>
+    </div>
+
+    <div class="make-demos" data-tabs="make" data-tabs-auto>
+      <div class="seg make-seg" role="tablist" aria-label="两段成品" data-i18n-aria-label="两段成品||Two finished pieces">
+        <button type="button" role="tab" data-tab="heat" id="mk-tab-heat" aria-controls="mk-heat"><span class="zh" lang="zh-CN">过程动画<i class="sep"> · </i>接触传热</span><span class="en" lang="en">Process<i class="sep"> · </i>contact heat transfer</span></button>
+        <button type="button" role="tab" data-tab="geo" id="mk-tab-geo" aria-controls="mk-geo"><span class="zh" lang="zh-CN">几何剪拼<i class="sep"> · </i>平行四边形</span><span class="en" lang="en">Cut and rearrange<i class="sep"> · </i>parallelogram</span></button>
+      </div>
+      <div data-panel="heat" id="mk-heat" role="tabpanel" aria-labelledby="mk-tab-heat">
+        <div class="sci" data-heat data-maker="open">
+          <noscript><p class="wb-fine"><span class="zh" lang="zh-CN">此处是一段可操作的动画，需要启用 JavaScript。</span><span class="en" lang="en">This is an interactive animation and needs JavaScript.</span></p></noscript>
+        </div>
+      </div>
+      <div data-panel="geo" id="mk-geo" role="tabpanel" aria-labelledby="mk-tab-geo" hidden>
+        <div class="sci" data-geo data-maker="open">
+          <noscript><p class="wb-fine"><span class="zh" lang="zh-CN">此处是一段可操作的动画，需要启用 JavaScript。</span><span class="en" lang="en">This is an interactive animation and needs JavaScript.</span></p></noscript>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="compare">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span class="zh" lang="zh-CN">与一对一定制的区别</span><span class="en" lang="en">How it differs from the custom build</span></h2>
+      <p class="lead"><span class="zh" lang="zh-CN">想自己动手，选家长实操课；想要一整套工作台，选一对一定制。两者互不为前提：不上课也可以直接委托定制，上过课也不必定制。</span><span class="en" lang="en">To build it yourself, take the Parent Workshop; for a complete workbench, commission a custom build. Neither is a prerequisite for the other: you can commission a build without the workshop, and the workshop does not commit you to a build.</span></p>
+    </div>
+    <div class="cmp" role="table" aria-label="家长实操课与一对一定制对比" data-i18n-aria-label="家长实操课与一对一定制对比||Parent Workshop compared with the custom build">
+      <div class="cmp-row cmp-head" role="row">
+        <span role="columnheader" class="sr-only"><span class="zh" lang="zh-CN">项目</span><span class="en" lang="en">Item</span></span>
+        <span role="columnheader"><span class="zh" lang="zh-CN">家长实操课</span><span class="en" lang="en">Parent Workshop</span></span>
+        <span role="columnheader"><span class="zh" lang="zh-CN">一对一定制</span><span class="en" lang="en">1-on-1 custom build</span></span>
+      </div>
+      <div class="cmp-row" role="row">
+        <span role="rowheader"><span class="zh" lang="zh-CN">由谁制作</span><span class="en" lang="en">Who builds</span></span>
+        <span role="cell" data-label="家长实操课" data-i18n-data-label="家长实操课||Parent Workshop"><span class="zh" lang="zh-CN">家长亲手制作，顾问在旁指导。</span><span class="en" lang="en">You build it yourself, with an advisor guiding you.</span></span>
+        <span role="cell" data-label="一对一定制" data-i18n-data-label="一对一定制||1-on-1 custom build"><span class="zh" lang="zh-CN">团队设计和开发，家长参与判断和确认。</span><span class="en" lang="en">Our team designs and builds; you take part in the judgments and sign-offs.</span></span>
+      </div>
+      <div class="cmp-row" role="row">
+        <span role="rowheader"><span class="zh" lang="zh-CN">范围</span><span class="en" lang="en">Scope</span></span>
+        <span role="cell" data-label="家长实操课" data-i18n-data-label="家长实操课||Parent Workshop"><span class="zh" lang="zh-CN">一节课，一个问题。</span><span class="en" lang="en">One session, one question.</span></span>
+        <span role="cell" data-label="一对一定制" data-i18n-data-label="一对一定制||1-on-1 custom build"><span class="zh" lang="zh-CN">按孩子和学科定制的一套工作台。</span><span class="en" lang="en">A workbench built around one child and one subject.</span></span>
+      </div>
+      <div class="cmp-row" role="row">
+        <span role="rowheader"><span class="zh" lang="zh-CN">交付成果</span><span class="en" lang="en">What you receive</span></span>
+        <span role="cell" data-label="家长实操课" data-i18n-data-label="家长实操课||Parent Workshop"><span class="zh" lang="zh-CN">一个基础版小工具，可回家试用。</span><span class="en" lang="en">A basic working version of a small tool to try at home.</span></span>
+        <span role="cell" data-label="一对一定制" data-i18n-data-label="一对一定制||1-on-1 custom build"><span class="zh" lang="zh-CN">按约定范围交付的学科工作台。</span><span class="en" lang="en">A subject workbench delivered to an agreed scope.</span></span>
+      </div>
+      <div class="cmp-row" role="row">
+        <span role="rowheader"><span class="zh" lang="zh-CN">时间与收费</span><span class="en" lang="en">Time and fees</span></span>
+        <span role="cell" data-label="家长实操课" data-i18n-data-label="家长实操课||Parent Workshop"><span class="zh" lang="zh-CN">单次 90 分钟，按次收费。</span><span class="en" lang="en">90 minutes per session, charged per session.</span></span>
+        <span role="cell" data-label="一对一定制" data-i18n-data-label="一对一定制||1-on-1 custom build"><span class="zh" lang="zh-CN">范围、交付时间、费用和修改次数单独确认。</span><span class="en" lang="en">Scope, delivery time, fees and rounds of revision confirmed individually.</span></span>
+      </div>
+      <div class="cmp-row cmp-foot" role="row">
+        <span role="rowheader" class="sr-only"><span class="zh" lang="zh-CN">了解更多</span><span class="en" lang="en">More</span></span>
+        <span role="cell"><a class="link" href="/contact?service=class"><span class="zh" lang="zh-CN">咨询实操课</span><span class="en" lang="en">Ask about the workshop</span></a></span>
+        <span role="cell"><a class="link" href="/custom"><span class="zh" lang="zh-CN">了解一对一定制</span><span class="en" lang="en">About the custom build</span></a></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-paper2" id="prepare">
+  <div class="wrap split">
+    <div class="split-head">
+      <h2><span class="zh" lang="zh-CN">课前准备</span><span class="en" lang="en">Before the session</span></h2>
+      <p class="lead"><span class="zh" lang="zh-CN">只需要准备一个具体问题。</span><span class="en" lang="en">All you need to prepare is one specific question.</span></p>
+    </div>
+    <ul class="bounds">
+      <li>
+        <h3><span class="zh" lang="zh-CN">想好一个具体困难</span><span class="en" lang="en">Decide on one specific difficulty</span></h3>
+        <p><span class="zh" lang="zh-CN">“数学不好”太大。“列因数总是漏”就可以开始了。</span><span class="en" lang="en">“Bad at maths” is too broad. “Keeps missing factors when listing them” is enough to start.</span></p>
+      </li>
+      <li>
+        <h3><span class="zh" lang="zh-CN">带一两份相关的作业或笔记</span><span class="en" lang="en">Bring one or two related pieces of homework or notes</span></h3>
+        <p><span class="zh" lang="zh-CN">建议先脱敏：去掉姓名和学校。</span><span class="en" lang="en">Ideally anonymised: remove names and the school.</span></p>
+      </li>
+      <li>
+        <h3><span class="zh" lang="zh-CN">线下或线上</span><span class="en" lang="en">In person or online</span></h3>
+        <p><span class="zh" lang="zh-CN">线下覆盖杭州、新加坡，线上不限地域。具体安排在咨询回复里确认。</span><span class="en" lang="en">In person in Hangzhou and Singapore; online anywhere. The arrangements are confirmed in our reply to your enquiry.</span></p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="cta-band">
+  <span class="cta-dot" aria-hidden="true"></span>
+  <div class="wrap cta-in">
+    <div>
+      <h2><span class="zh" lang="zh-CN">预约咨询</span><span class="en" lang="en">Book a consultation</span></h2>
+      <p><span class="zh" lang="zh-CN">告知年级、科目和想解决的具体困难即可。页面会将内容整理成一封邮件草稿，由你自己发送。</span><span class="en" lang="en">Tell us the year group, the subject and the specific difficulty you want to work on. The page turns it into an email draft, and you send it yourself.</span></p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-white btn-lg" href="/contact?service=class"><span class="zh" lang="zh-CN">填写咨询信息</span><span class="en" lang="en">Start your enquiry</span><span class="arr" aria-hidden="true">→</span></a>
+      <a class="link" href="/faq"><span class="zh" lang="zh-CN">家长常见问题</span><span class="en" lang="en">Parent FAQ</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-top">
+    <div class="footer-brand">
+      <a class="brand brand-inverse" href="/" aria-label="临界创新 首页" data-i18n-aria-label="临界创新 首页||Critical Point home">
+        <img class="brand-mark" src="/assets/img/logo-mark-white.png" alt="" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-name">
+            <span class="brand-zh">临界创新</span>
+            <span class="brand-en">Critical Point</span>
+          </span>
+        </span>
+      </a>
+      <p class="footer-tag"><span class="zh" lang="zh-CN">专注家庭学习的 AI 教育科技公司</span><span class="en" lang="en">AI education technology for learning at home</span></p>
+      <p class="footer-line"><span class="zh" lang="zh-CN">让每位家长都能因材施教。</span><span class="en" lang="en">Helping every parent teach the child in front of them.</span></p>
+      <p class="footer-note"><span class="zh" lang="zh-CN">线下覆盖杭州、新加坡，线上不限地域。<br>香港为公司注册与办公所在地，不作为授课地点。</span><span class="en" lang="en">In person in Hangzhou and Singapore; online anywhere.<br>Hong Kong is our registered and business office, not a teaching location.</span></p>
+    </div>
+
+    <nav class="footer-col" aria-label="家长服务" data-i18n-aria-label="家长服务||For parents">
+      <h2><span class="zh" lang="zh-CN">给家长</span><span class="en" lang="en">For parents</span></h2>
+      <a href="/custom"><span class="zh" lang="zh-CN">一对一定制</span><span class="en" lang="en">1-on-1 custom build</span></a>
+      <a href="/parent-class"><span class="zh" lang="zh-CN">家长实操课</span><span class="en" lang="en">Parent Workshop</span></a>
+      <a href="/custom#follow-up"><span class="zh" lang="zh-CN">后续咨询与陪伴</span><span class="en" lang="en">Follow-up sessions</span></a>
+      <a href="/cases"><span class="zh" lang="zh-CN">案例与作品</span><span class="en" lang="en">Cases &amp; work</span></a>
+      <a href="/team"><span class="zh" lang="zh-CN">顾问团队</span><span class="en" lang="en">Advisors</span></a>
+    </nav>
+
+    <nav class="footer-col is-teen" aria-label="少年产品实战派" data-i18n-aria-label="少年产品实战派||Young Product Builders">
+      <h2><span class="zh" lang="zh-CN">给孩子 · 旗下子品牌</span><span class="en" lang="en"><span class="nowrap">Ages 9–15</span> · sub-brand</span></h2>
+      <a class="footer-teen" href="/teen"><i class="teen-mark" aria-hidden="true"></i><span class="zh" lang="zh-CN">少年产品实战派</span><span class="en" lang="en">Young Product Builders</span></a>
+      <a href="/teen#levels"><span class="zh" lang="zh-CN">三层进阶</span><span class="en" lang="en">Three levels</span></a>
+      <a href="/teen#bookfair"><span class="zh" lang="zh-CN">课堂示例</span><span class="en" lang="en">Class example</span></a>
+      <a href="/teen#projects"><span class="zh" lang="zh-CN">项目示例</span><span class="en" lang="en">Projects</span></a>
+      <a href="/teen#formats"><span class="zh" lang="zh-CN">年龄与形式</span><span class="en" lang="en">Ages and formats</span></a>
+    </nav>
+
+    <nav class="footer-col is-co" aria-label="公司" data-i18n-aria-label="公司||Company">
+      <h2><span class="zh" lang="zh-CN">公司</span><span class="en" lang="en">Company</span></h2>
+      <a href="/about"><span class="zh" lang="zh-CN">关于我们</span><span class="en" lang="en">About us</span></a>
+      <a href="/join"><span class="zh" lang="zh-CN">讲师与顾问招募</span><span class="en" lang="en">Careers</span></a>
+      <a href="/contact"><span class="zh" lang="zh-CN">联系我们</span><span class="en" lang="en">Contact</span></a>
+      <a href="/faq"><span class="zh" lang="zh-CN">家长常见问题</span><span class="en" lang="en">Parent FAQ</span></a>
+      <a href="/terms#service"><span class="zh" lang="zh-CN">服务说明</span><span class="en" lang="en">Service terms</span></a>
+      <a href="/terms#privacy"><span class="zh" lang="zh-CN">隐私与作品授权</span><span class="en" lang="en">Privacy &amp; work consent</span></a>
+    </nav>
+  </div>
+
+  <div class="wrap footer-legal">
+    <dl>
+      <div><dt><span class="zh" lang="zh-CN">公司</span><span class="en" lang="en">Company</span></dt><dd><span class="zh" lang="zh-CN">临界创新互联网技术服务有限公司</span><span class="en" lang="en">Critical Point Internet Technology Service Limited</span><span class="zh" lang="en"> · Critical Point Internet Technology Service Limited</span></dd></div>
+      <div><dt><span class="zh" lang="zh-CN">香港登记</span><span class="en" lang="en">Hong Kong registration</span></dt><dd><span class="zh" lang="zh-CN">2025 年 6 月 11 日 · 商业登记号码 78296297</span><span class="en" lang="en">11 June 2025 · Business Registration No. 78296297</span></dd></div>
+      <div><dt><span class="zh" lang="zh-CN">办公地址</span><span class="en" lang="en">Office</span></dt><dd><span class="zh" lang="zh-CN">香港旺角弥敦道 625 号雅兰中心办公楼二期 15 楼 1508 室</span><span class="en" lang="en">Room 1508, 15/F, Office Tower Two, Grand Plaza, 625 Nathan Road, Mong Kok, Hong Kong</span></dd></div>
+      <div><dt><span class="zh" lang="zh-CN">业务咨询</span><span class="en" lang="en">Enquiries</span></dt><dd><a href="/contact">rance811@gmail.com</a></dd></div>
+    </dl>
+    <p class="footer-fine">
+      <span>© 2026 <span class="zh" lang="zh-CN">临界创新</span><span class="en" lang="en">Critical Point</span></span>
+    </p>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js?v=0998abb0" defer></script>
+<script src="/assets/js/science.js?v=0998abb0" defer></script>
+</body>
+</html>
