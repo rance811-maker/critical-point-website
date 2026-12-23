@@ -4,21 +4,24 @@ Company website for Critical Point Internet Technology Service Limited.
 
 Live site: https://meetcriticalpoint.com (Netlify) and https://www.meetcriticalpoint.com (Tencent EdgeOne)
 
-## Two parts, one build
+## How the site is built
 
 | Part | Addresses | Where it comes from |
 | --- | --- | --- |
 | Company site | `/`, `/custom`, `/parent-class`, `/cases`, `/team`, `/teen`, `/about`, `/join`, `/faq`, `/contact`, `/terms` | `site/`, finished static pages in Simplified Chinese and English (`?lang=en`) |
-| Consulting and training | `/services`, `/en/services`, `/zh-hant/services` | `app/`, React and vinext, with the enquiry form |
+| Former consulting pages (retired on 2026-12-24) | `/services`, `/en/services`, `/zh-hant/services` | Redirect pages in `site/` that lead to the services section of the home page. The former pages are still in `app/` |
 
 `pnpm run build` builds the app into `dist/client`, then `scripts/copy-prerendered.mjs` copies `site/` over it. The company site therefore replaces the app's own home pages, 404 page, `robots.txt` and `sitemap.xml`. The former home addresses `/zh` and `/zh-hant` lead to the new home page.
 
 Both hosts build from `main`. Canonical links, share cards and the sitemap use the `www` address, because the Netlify copy stops updating whenever the monthly deploy credits run out.
 
 - **Updating the company site:** `site/` is generated from a separate source project. Replace the whole folder with a new copy; do not edit the files in it by hand.
-- **Going back to the previous home page:** revert the commit that added `site/`. The former home page is still in `app/HomePage.tsx`.
+- **Going back to the previous home page:** revert the commit that added `site/` and the later ones. The former home page is still in `app/HomePage.tsx`.
+- **Bringing the consulting pages back:** delete `services.html`, `en/services.html` and `zh-hant/services.html` from `site/`, remove their three redirects from `netlify.toml`, and copy the `.rsc` files again in `scripts/copy-prerendered.mjs`.
 
-## Stack of the consulting pages
+## Stack of the former consulting pages
+
+These pages are no longer served. The notes below describe the code that remains in `app/`.
 
 - React and vinext, exported as static pages
 - Project brief submissions stored in Supabase
@@ -39,9 +42,9 @@ Netlify uses `netlify.toml` to build and publish `dist/client`.
 
 Apply `supabase/schema.sql` once in the Supabase SQL editor before enabling the production form.
 
-## More services and unified contact
+## More services and unified contact (retired)
 
-The pages are `/services` (Simplified Chinese), `/en/services` (English) and `/zh-hant/services` (Traditional Chinese). The company site does not link to them. Enterprise AI work is described in the introduction and quoted by project; the page then presents paid consultation, AI/product training, upcoming free AI products, and contact/social accounts without repeating the founder biography.
+The pages were `/services` (Simplified Chinese), `/en/services` (English) and `/zh-hant/services` (Traditional Chinese). The company site does not link to them. Enterprise AI work is described in the introduction and quoted by project; the page then presents paid consultation, AI/product training, upcoming free AI products, and contact/social accounts without repeating the founder biography.
 
 The unified contact form is now on the service page. Service links preselect a topic using `?service=career#enquiry` (or another valid service ID). Enterprise enquiries retain the original four project stages; other topics store the chosen topic label in `stage`, which matches the existing `supabase/schema.sql` text constraint. Scope, prices and résumé-sharing conditions are unchanged. There is no automatic payment or booking.
 

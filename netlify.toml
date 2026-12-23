@@ -46,6 +46,25 @@
   status = 301
   force = true
 
+# The former consulting pages are retired. Their addresses lead to the services section.
+[[redirects]]
+  from = "/services"
+  to = "/?lang=zh#services"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/services"
+  to = "/?lang=en#services"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/zh-hant/services"
+  to = "/?lang=zh#services"
+  status = 301
+  force = true
+
 # Send the default Netlify subdomain to the primary domain so search engines index one host only.
 [[redirects]]
   from = "https://critical-point-ai.netlify.app/*"

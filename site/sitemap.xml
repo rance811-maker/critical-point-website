@@ -1,65 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.meetcriticalpoint.com/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://www.meetcriticalpoint.com/about</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://www.meetcriticalpoint.com/cases</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://www.meetcriticalpoint.com/contact</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://www.meetcriticalpoint.com/custom</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://www.meetcriticalpoint.com/faq</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://www.meetcriticalpoint.com/join</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://www.meetcriticalpoint.com/parent-class</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://www.meetcriticalpoint.com/team</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://www.meetcriticalpoint.com/teen</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://www.meetcriticalpoint.com/terms</loc>
-    <lastmod>2026-12-23</lastmod>
-  </url>
-  <url>
-    <loc>https://www.meetcriticalpoint.com/services</loc>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.meetcriticalpoint.com/services"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.meetcriticalpoint.com/en/services"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.meetcriticalpoint.com/zh-hant/services"/>
-  </url>
-  <url>
-    <loc>https://www.meetcriticalpoint.com/en/services</loc>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.meetcriticalpoint.com/services"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.meetcriticalpoint.com/en/services"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.meetcriticalpoint.com/zh-hant/services"/>
-  </url>
-  <url>
-    <loc>https://www.meetcriticalpoint.com/zh-hant/services</loc>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.meetcriticalpoint.com/services"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.meetcriticalpoint.com/en/services"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.meetcriticalpoint.com/zh-hant/services"/>
+    <lastmod>2026-12-24</lastmod>
   </url>
 </urlset>

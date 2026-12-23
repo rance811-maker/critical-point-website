@@ -10,12 +10,14 @@ if (!existsSync(from)) {
   console.error(`[copy-prerendered] ${from} not found — did vinext prerender run?`);
   process.exit(1);
 }
-cpSync(from, to, { recursive: true });
+// The .rsc payloads are left out: every page the app prerenders is replaced by
+// site/ below, and the payloads would keep the retired pages readable.
+cpSync(from, to, { recursive: true, filter: (file) => !file.endsWith(".rsc") });
 console.log(`[copy-prerendered] copied ${from} -> ${to}`);
 
 // The company site is a set of finished static pages kept in site/ (see README).
 // It goes in last, so it replaces the app's own home pages, 404, robots.txt and
-// sitemap.xml. The /services pages built above stay as they are.
+// sitemap.xml. The retired /services pages are replaced by redirect pages.
 // This lives here, not in a separate build step, because every host runs this script.
 const site = "site";
 if (!existsSync(`${site}/index.html`)) {
