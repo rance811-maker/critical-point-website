@@ -87,7 +87,7 @@ html[data-lang="en"] .plan-tag { min-width: 5.6em; }
 .wb-bar { display: grid; gap: 14px; padding: 16px clamp(16px, 2.6vw, 28px); background: var(--ink); color: #fff; }
 .wb-title { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
 .wb-title strong { font-size: 1.0625rem; letter-spacing: .02em; }
-.wb-logo { width: 28px; height: 28px; border-radius: 8px; background: #fff url(../img/logo-mark.png) center / 86% no-repeat; }
+.wb-logo { width: 28px; height: 28px; border-radius: 8px; background: #fff url(../img/logo-mark.png?v=2803cd61) center / 86% no-repeat; }
 .wb-bar .demo-flag { background: transparent; color: rgba(255, 255, 255, .78); border-color: rgba(255, 255, 255, .4); }
 .wb-meta { display: grid; gap: 8px 28px; font-size: .8438rem; line-height: 1.5; }
 .wb-meta dt { font-size: .7rem; letter-spacing: .08em; color: rgba(255, 255, 255, .55); }

@@ -13,7 +13,7 @@ Live site: https://meetcriticalpoint.com (Netlify) and https://www.meetcriticalp
 
 `pnpm run build` builds the app into `dist/client`, then `scripts/copy-prerendered.mjs` copies `site/` over it. The company site therefore replaces the app's own home pages, 404 page, `robots.txt` and `sitemap.xml`. The former home addresses `/zh` and `/zh-hant` lead to the new home page.
 
-Both hosts build from `main`.
+Both hosts build from `main`. Canonical links, share cards and the sitemap use the `www` address, because the Netlify copy stops updating whenever the monthly deploy credits run out.
 
 - **Updating the company site:** `site/` is generated from a separate source project. Replace the whole folder with a new copy; do not edit the files in it by hand.
 - **Going back to the previous home page:** revert the commit that added `site/`. The former home page is still in `app/HomePage.tsx`.

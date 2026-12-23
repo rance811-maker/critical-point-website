@@ -6,7 +6,7 @@ export function buildServicesMetadata(lang: Lang): Metadata {
   const descriptionText = "除一单一议的企业 AI 诊断及方案外，临界创新也提供主题、范围和价格明确的标准化个人咨询、AI 与产品培训，并提供免费的 AI 产品体验。查看服务、收费、联系方式与社交账号。";
   const description = lang === "en" ? "Alongside enterprise AI assessment and solutions quoted by project, Critical Point offers personal consulting and AI and product training with clearly defined topics and rates, plus free AI product experiences. Explore services, fees, contact details and social accounts." : lang === "zh-Hant" ? toTraditional(descriptionText) : descriptionText;
   return {
-    metadataBase: new URL("https://meetcriticalpoint.com"),
+    metadataBase: new URL("https://www.meetcriticalpoint.com"),
     title,
     description,
     alternates: { canonical: servicePaths[lang], languages: { ...servicePaths, "x-default": "/services" } },
