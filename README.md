@@ -8,7 +8,7 @@ Live site: https://meetcriticalpoint.com (Netlify) and https://www.meetcriticalp
 
 | Part | Addresses | Where it comes from |
 | --- | --- | --- |
-| Company site | `/`, `/custom`, `/parent-class`, `/cases`, `/team`, `/teen`, `/about`, `/join`, `/faq`, `/contact`, `/terms` | `site/`, finished static pages in Simplified Chinese and English (`?lang=en`) |
+| Company site | `/`, `/custom`, `/parent-class`, `/cases`, `/team`, `/teen`, `/about`, `/faq`, `/contact`, `/terms` | `site/`, finished static pages in Simplified Chinese and English (`?lang=en`) |
 | Former consulting pages (retired on 2026-12-24) | `/services`, `/en/services`, `/zh-hant/services` | Redirect pages in `site/` that lead to the services section of the home page. The former pages are still in `app/` |
 
 `pnpm run build` builds the app into `dist/client`, then `scripts/copy-prerendered.mjs` copies `site/` over it. The company site therefore replaces the app's own home pages, 404 page, `robots.txt` and `sitemap.xml`. The app's own scripts and styles (`_next`) are removed at the end, because no page uses them any more. The former home addresses `/zh` and `/zh-hant` lead to the new home page.
