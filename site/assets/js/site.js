@@ -173,7 +173,9 @@
       '<span class="swipe-count mono"><b></b> / ' + cards.length + '</span>' +
       '<button type="button" data-dir="-1" data-i18n-aria-label="上一张||Previous" aria-label="' + CP.pick('上一张', 'Previous') + '">←</button>' +
       '<button type="button" data-dir="1" data-i18n-aria-label="下一张||Next" aria-label="' + CP.pick('下一张', 'Next') + '">→</button>';
+    var more = row.nextElementSibling;
     row.parentNode.insertBefore(bar, row.nextSibling);
+    if (more && more.classList.contains('swipe-more')) { bar.classList.add('has-more'); bar.appendChild(more); }
     var dots = CP.qsa('i', bar), num = CP.qs('b', bar), btns = CP.qsa('button', bar), at = -1;
     function offset(i) { return cards[i].offsetLeft - cards[0].offsetLeft; }
     function room() { return row.scrollWidth - row.clientWidth; }
