@@ -11,13 +11,13 @@ Live site: https://meetcriticalpoint.com (Netlify) and https://www.meetcriticalp
 | Company site | `/`, `/custom`, `/parent-class`, `/cases`, `/team`, `/teen`, `/about`, `/join`, `/faq`, `/contact`, `/terms` | `site/`, finished static pages in Simplified Chinese and English (`?lang=en`) |
 | Former consulting pages (retired on 2026-12-24) | `/services`, `/en/services`, `/zh-hant/services` | Redirect pages in `site/` that lead to the services section of the home page. The former pages are still in `app/` |
 
-`pnpm run build` builds the app into `dist/client`, then `scripts/copy-prerendered.mjs` copies `site/` over it. The company site therefore replaces the app's own home pages, 404 page, `robots.txt` and `sitemap.xml`. The former home addresses `/zh` and `/zh-hant` lead to the new home page.
+`pnpm run build` builds the app into `dist/client`, then `scripts/copy-prerendered.mjs` copies `site/` over it. The company site therefore replaces the app's own home pages, 404 page, `robots.txt` and `sitemap.xml`. The app's own scripts and styles (`_next`) are removed at the end, because no page uses them any more. The former home addresses `/zh` and `/zh-hant` lead to the new home page.
 
 Both hosts build from `main`. Canonical links, share cards and the sitemap use the `www` address, because the Netlify copy stops updating whenever the monthly deploy credits run out.
 
 - **Updating the company site:** `site/` is generated from a separate source project. Replace the whole folder with a new copy; do not edit the files in it by hand.
-- **Going back to the previous home page:** revert the commit that added `site/` and the later ones. The former home page is still in `app/HomePage.tsx`.
-- **Bringing the consulting pages back:** delete `services.html`, `en/services.html` and `zh-hant/services.html` from `site/`, remove their three redirects from `netlify.toml`, and copy the `.rsc` files again in `scripts/copy-prerendered.mjs`.
+- **Going back to the previous home page:** revert the commit that added `site/` and the later ones. The former home page is still in `app/HomePage.tsx`; its portrait was removed from `public/` and returns with the revert.
+- **Bringing the consulting pages back:** delete `services.html`, `en/services.html` and `zh-hant/services.html` from `site/`, remove their three redirects from `netlify.toml`, and in `scripts/copy-prerendered.mjs` copy the `.rsc` files again and keep `_next`.
 
 ## Stack of the former consulting pages
 

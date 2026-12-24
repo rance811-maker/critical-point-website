@@ -176,25 +176,61 @@
     row.parentNode.insertBefore(bar, row.nextSibling);
     var dots = CP.qsa('i', bar), num = CP.qs('b', bar), btns = CP.qsa('button', bar), at = -1;
     function offset(i) { return cards[i].offsetLeft - cards[0].offsetLeft; }
+    function room() { return row.scrollWidth - row.clientWidth; }
     function update() {
-      var x = row.scrollLeft, best = 0;
+      var x = row.scrollLeft, end = room(), best = 0, first = x <= 2, last = row.clientWidth > 0 && x >= end - 2;
       cards.forEach(function (c, i) { if (Math.abs(offset(i) - x) < Math.abs(offset(best) - x)) best = i; });
-      if (row.scrollWidth > row.clientWidth && x >= row.scrollWidth - row.clientWidth - 2) best = cards.length - 1;
+      if (end > 2 && last) best = cards.length - 1;
+      row.classList.toggle('at-start', first);
+      row.classList.toggle('at-end', last);
+      btns[0].disabled = first;
+      btns[1].disabled = last;
       if (best === at) return;
       at = best;
       dots.forEach(function (d, i) { d.className = i === at ? 'is-on' : ''; });
       num.textContent = at + 1;
-      btns[0].disabled = at === 0;
-      btns[1].disabled = at === cards.length - 1;
     }
+    function next(x, dir) {
+      var spots = cards.map(function (c, i) { return Math.min(offset(i), room()); });
+      var ok = spots.filter(function (s) { return dir > 0 ? s > x + 4 : s < x - 4; });
+      return ok.length ? ok[dir > 0 ? 0 : ok.length - 1] : (dir > 0 ? room() : 0);
+    }
+    function go(x) { row.scrollTo({ left: x, behavior: CP.reducedMotion() ? 'auto' : 'smooth' }); }
     row.addEventListener('scroll', update, { passive: true });
     window.addEventListener('resize', update);
+    if (window.ResizeObserver) new ResizeObserver(update).observe(row);
     bar.addEventListener('click', function (e) {
       var b = e.target.closest('button');
-      if (!b) return;
-      var i = Math.max(0, Math.min(cards.length - 1, at + Number(b.getAttribute('data-dir'))));
-      row.scrollTo({ left: offset(i), behavior: CP.reducedMotion() ? 'auto' : 'smooth' });
+      if (b) go(next(row.scrollLeft, Number(b.getAttribute('data-dir'))));
     });
+    var drag = null, calm = 0;
+    row.addEventListener('dragstart', function (e) { e.preventDefault(); });
+    row.addEventListener('pointerdown', function (e) {
+      if (e.pointerType !== 'mouse' || e.button || room() <= 2 || e.target.closest('a, button, input, select, textarea')) return;
+      clearTimeout(calm);
+      drag = { x: e.clientX, left: row.scrollLeft, id: e.pointerId, on: false };
+    });
+    row.addEventListener('pointermove', function (e) {
+      if (!drag || e.pointerId !== drag.id) return;
+      var dx = e.clientX - drag.x;
+      if (!drag.on) {
+        if (Math.abs(dx) < 5) return;
+        drag.on = true;
+        row.classList.add('is-drag');
+        row.setPointerCapture(drag.id);
+      }
+      row.scrollLeft = drag.left - dx;
+    });
+    function drop(e) {
+      if (!drag || e.pointerId !== drag.id) return;
+      var was = drag, dir = e.clientX < was.x ? 1 : -1;
+      drag = null;
+      if (!was.on) return;
+      go(next(row.scrollLeft - dir * 8, dir));
+      calm = setTimeout(function () { row.classList.remove('is-drag'); }, 500);
+    }
+    row.addEventListener('pointerup', drop);
+    row.addEventListener('pointercancel', drop);
     update();
   }
   CP.tabs = function (el, opts) {

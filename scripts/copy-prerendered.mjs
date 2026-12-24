@@ -1,7 +1,7 @@
 // vinext writes prerendered pages to dist/server/prerendered-routes when
 // prerendering is enabled via the Vite plugin. Copy them next to the static
 // assets so any static host (Netlify, EdgeOne Pages) can serve dist/client.
-import { cpSync, existsSync } from "node:fs";
+import { cpSync, existsSync, rmSync } from "node:fs";
 
 const from = "dist/server/prerendered-routes";
 const to = "dist/client";
@@ -26,3 +26,8 @@ if (!existsSync(`${site}/index.html`)) {
 }
 cpSync(site, to, { recursive: true });
 console.log(`[copy-prerendered] copied ${site} -> ${to}`);
+
+// Every page of the app is retired, so nothing uses its scripts and styles any more.
+// Left in place, they would keep the former pages' text readable by address.
+rmSync(`${to}/_next`, { recursive: true, force: true });
+console.log(`[copy-prerendered] removed ${to}/_next`);
